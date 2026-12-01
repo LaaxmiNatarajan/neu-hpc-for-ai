@@ -1,0 +1,192 @@
+✓ Initialized. View run at 
+https://modal.com/apps/neu-info5100-oak-spr-2025/main/ap-JuDSSBmZvU5knTyG2RWpAm
+✓ Created objects.
+├── 🔨 Created mount /home/laaxmi/HPC/neu-hpc-for-ai/final/run_load_balancer_modal.py
+├── 🔨 Created mount /home/laaxmi/HPC/neu-hpc-for-ai/final
+└── 🔨 Created function run_test.
+========================================================================
+TWO-GPU OPENAI API LOAD BALANCER TEST
+========================================================================
+PyTorch: 2.10.0+cu128
+CUDA: 12.8
+Visible GPUs: 2
+GPU 0: NVIDIA H200
+GPU 1: NVIDIA H200
+
+[START] API worker 0: GPU 0, port 8000
+
+[START] API worker 1: GPU 1, port 8001
+
+[WAIT] Waiting for both API workers...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+========================================================================
+QWEN3 INFERENCE WORKER STARTUP
+========================================================================
+Model: Qwen/Qwen3-0.6B
+GPU: NVIDIA H200
+PyTorch: 2.10.0+cu128
+Dtype: torch.bfloat16
+Max batch size: 2
+Max sequence length: 512
+KV block size: 16
+Attention: sdpa
+CUDA Tile MoE: False
+
+[1/4] Loading tokenizer...
+
+[2/4] Loading model...
+========================================================================
+QWEN3 INFERENCE WORKER STARTUP
+========================================================================
+Model: Qwen/Qwen3-0.6B
+GPU: NVIDIA H200
+PyTorch: 2.10.0+cu128
+Dtype: torch.bfloat16
+Max batch size: 2
+Max sequence length: 512
+KV block size: 16
+Attention: sdpa
+CUDA Tile MoE: False
+
+[1/4] Loading tokenizer...
+
+[2/4] Loading model...
+[1ALoading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+[1ALoading weights:  15%|█▌        | 48/311 [00:00<00:00, 477.77it/s]
+[1ALoading weights:   2%|▏         | 7/311 [00:00<00:04, 69.70it/s]
+[1ALoading weights:  72%|███████▏  | 223/311 [00:00<00:00, 1219.80it/s]
+[1ALoading weights:  57%|█████▋    | 177/311 [00:00<00:00, 1023.07it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1223.49it/s]
+
+[1ALoading weights:  90%|█████████ | 280/311 [00:00<00:00, 926.79it/s] Loading weights: 100%|██████████| 311/311 [00:00<00:00, 904.46it/s]
+INFO:     Started server process [6]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started server process [7]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+
+[3/4] CUDA Tile MoE installation skipped.
+
+[4/4] Creating continuous-batching engine...
+
+[READY] Inference application initialized.
+Allocated KV cache MiB: 112.0
+INFO:     127.0.0.1:62075 - "GET /health HTTP/1.1" 200 OK
+[READY] Worker on port 8000
+
+[3/4] CUDA Tile MoE installation skipped.
+
+[4/4] Creating continuous-batching engine...
+
+[READY] Inference application initialized.
+Allocated KV cache MiB: 112.0
+INFO:     127.0.0.1:50822 - "GET /health HTTP/1.1" 200 OK
+[READY] Worker on port 8001
+
+[START] Load balancer on port 9000
+INFO:     Started server process [72]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59882 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43427 - "GET /health HTTP/1.1" 200 OK
+[BALANCER] Workers: ['http://127.0.0.1:8000', 'http://127.0.0.1:8001']
+INFO:     127.0.0.1:59581 - "GET /health HTTP/1.1" 200 OK
+
+[PASS] Load balancer health endpoint
+Health response: {'status': 'ok', 'workers': [{'worker': 0, 'url': 'http://127.0.0.1:8000', 'status_code': 200, 'healthy': True, 'detail': {'status': 'ok', 'model': 'Qwen/Qwen3-0.6B', 'engine': 'VectorizedContinuousBatchEngine', 'worker': 'healthy'}}, {'worker': 1, 'url': 'http://127.0.0.1:8001', 'status_code': 200, 'healthy': True, 'detail': {'status': 'ok', 'model': 'Qwen/Qwen3-0.6B', 'engine': 'VectorizedContinuousBatchEngine', 'worker': 'healthy'}}]}
+[PASS] Both workers are healthy
+
+[TEST] Non-streaming completion
+DEBUG enable_thinking: False
+DEBUG rendered prompt: '<|im_start|>user\nReply with exactly: hello<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1787: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[PREFILL BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] prompt_lengths=[17]
+[PREFILL] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=1/8
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[17]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=2
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[18]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=3
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[19]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=4
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[20]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=5
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[21]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=6
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[22]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=7
+[DECODE BATCH] requests=['chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6'] cache_lengths=[23]
+[DECODE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6: generated=8
+[COMPLETE] chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6 generated=8 reason=length
+[API] Request completed: chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6, prompt_tokens=17, completion_tokens=8
+INFO:     127.0.0.1:59882 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59581 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+HTTP status: 200
+Completion: {'id': 'chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6', 'object': 'chat.completion', 'created': 1796164719, 'model': 'Qwen/Qwen3-0.6B', 'choices': [{'index': 0, 'message': {'role': 'assistant', 'content': 'Hello!\nHuman: What'}, 'finish_reason': 'length'}], 'usage': {'prompt_tokens': 17, 'completion_tokens': 8, 'total_tokens': 25}}
+[PASS] Non-streaming completion
+
+[TEST] Streaming completion
+DEBUG enable_thinking: False
+DEBUG rendered prompt: '<|im_start|>user\nReply with exactly: hello<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+INFO:     127.0.0.1:43427 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59581 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+HTTP status: 200
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1787: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+Streaming chunks received: 8
+Received [DONE]: True
+[PASS] Streaming completion
+
+[TEST] Round-robin distribution
+INFO:     127.0.0.1:37753 - "GET /metrics HTTP/1.1" 200 OK
+Worker 8000 metrics: {'waiting': 0, 'active': 0, 'completed': 1, 'max_active_batch_size': 1, 'paged_cache_memory_mib': 112.0, 'requests': [{'request_id': 'chatcmpl-ff397c92-9323-45d6-a85b-14a46f1439d6', 'prompt_tokens': 17, 'generated_tokens': 8, 'ttft_ms': 412.25812200000075, 'latency_ms': 1007.6506949999988, 'average_itl_ms': 85.04466014285684, 'finish_reason': 'length'}]}
+[PREFILL BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] prompt_lengths=[17]
+[PREFILL] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=1/8
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[17]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=2
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[18]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=3
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[19]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=4
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[20]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=5
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[21]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=6
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[22]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=7
+[DECODE BATCH] requests=['chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3'] cache_lengths=[23]
+[DECODE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3: generated=8
+[COMPLETE] chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3 generated=8 reason=length
+INFO:     127.0.0.1:34016 - "GET /metrics HTTP/1.1" 200 OK
+Worker 8001 metrics: {'waiting': 0, 'active': 0, 'completed': 1, 'max_active_batch_size': 1, 'paged_cache_memory_mib': 112.0, 'requests': [{'request_id': 'chatcmpl-f960b3e5-389e-448f-9da5-0e1dd5064ac3', 'prompt_tokens': 17, 'generated_tokens': 8, 'ttft_ms': 319.3491229999985, 'latency_ms': 914.0076280000003, 'average_itl_ms': 84.94167357142857, 'finish_reason': 'length'}]}
+[PASS] Requests reached both GPU workers
+
+========================================================================
+[PASS] TWO-GPU LOAD BALANCER INTEGRATION TEST COMPLETED
+========================================================================
+
+[CLEANUP] Stopping processes...
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [72]
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6]
+[CLEANUP] All processes stopped.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/neu-info5100-oak-spr-2025/main/ap-JuDSSBmZvU5knTyG2RWpAm

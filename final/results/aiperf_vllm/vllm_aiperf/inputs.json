@@ -1,0 +1,194 @@
+{
+  "data": [
+    {
+      "session_id": "5d5c7b34-dd4a-4bcb-8fb0-9d737490437a",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " with noise SECOND CONSPIRATOR And patient fools Whose children he hath slain their base throats tear With giving him glory THIRD CONSPIRATOR Therefore at your vantage Ere he express himself or move the people With what he would say let him feel your sword Which we will second When he lies along After your way his tale pronounced shall bury His reasons with his body AUFIDIUS Say no more Here come the lords Enter the Lords of the city ALL LORDS You are most welcome home AUFIDIUS I have not deserved it But worthy lords have you with heed perused What I have written to youALL LORDS We have"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "3a152a58-b574-4997-a83f-9b4f3b94b730",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " with us well bring thee to our crews And show thee all the treasure we have got Which with ourselves all rest at thy dispose Exeunt SCENE II Milan The court of the Dukes palace Enter Proteus PROTEUS Already have I been false to Valentine And now I must be as unjust to Thurio Under the colour of commending him I have access my own love to prefer But Silvia is too fair too true too holy To be corrupted with my worthless gifts When I protest true loyalty to her She twits me with my falsehood to my friend When to her beauty I commend my vows She bids me think how I have been for"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "7786ce1a-b355-4815-95e5-6829b030a608",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " my lord DON PEDRO No child but Hero shes his only heir Dost thou affect her Claudio CLAUDIO O my lord When you went onward on this ended action I looked upon her with a soldiers eye That likd but had a rougher task in hand Than to drive liking to the name of love But now I am returnd and that warthoughts Have left their places vacant in their rooms Come thronging soft and delicate desires All prompting me how fair young Hero is Saying I likd her ere I went to wars DON PEDRO Thou wilt be like a lover presently And tire the hearer with a book of words"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "b77b969a-7678-4b53-95bc-7aa3be9037a5",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "ful mercy Is nothing kin to foul redemption ANGELO You seemed of late to make the law a tyrant And rather proved the sliding of your brother A merriment than a vice ISABELLA O pardon me my lord It oft falls out To have what we would have we speak not what we mean I something do excuse the thing I hate For his advantage that I dearly love ANGELO We are all frail ISABELLA Else let my brother die If not a feodary but only he Owe and succeed by weakness ANGELO Nay women are frail too ISABELLA Ay as the glasses where they view themselves Which are as"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "23cf5788-6217-4325-845a-3867be7693f0",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " power over his mortal body His soul thou canst not have therefore begone RICHARD Sweet saint for charity be not so curst ANNE Foul devil for Gods sake hence and trouble us not For thou hast made the happy earth thy hell Filled it with cursing cries and deep exclaims If thou delight to view thy heinous deeds Behold this pattern of thy butcheries O gentlemen see see dead Henrys wounds Open their congealed mouths and bleed afresh Blush blush thou lump of foul deformity For tis thy presence that exhales this blood From cold and empty veins where no blood dwells Thy deeds in"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "e2787055-150e-45b7-a44f-8341b26d0089",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "uchio Katherina Vincentio and Attendants PETRUCHIO Sir heres the door this is Lucentios house My fathers bears more toward the marketplace Thither must I and here I leave you sir VINCENTIO You shall not choose but drink before you go I think I shall command your welcome here And by all likelihood some cheer is toward Knocks GREMIO Theyre busy within you were best knock louder Enter Pedant above at a window PEDANT Whats he that knocks as he would beat down the gate VINCENTIO Is Signior Lucentio within sir PEDANT Hes within sir but not to be spoken withal"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "1342085e-fcbc-4d9c-9128-83a351209d94",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " LEAR Now by Apollo KENT Now by Apollo King Thou swearst thy gods in vain LEAR O vassal Miscreant Laying his hand on his sword ALBANY and CORNWALL Dear sir forbear KENT Kill thy physician and the fee bestow Upon the foul disease Revoke thy gift Or whilst I can vent clamour from my throat Ill tell thee thou dost evil LEAR Hear me recreant on thine allegiance hear me Since thou hast sought to make us break our vows Which we durst never yet and with straind pride To come betwixt our sentences and our power Which nor our nature nor"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "dd6ec2b2-f04c-44d6-b901-c0c21adf69bd",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " LORENZO Descend for you must be my torchbearer JESSICA What must I hold a candle to my shames They in themselves good sooth are too too light Why tis an office of discovery love And I should be obscurd LORENZO So are you sweet Even in the lovely garnish of a boy But come at once For the close night doth play the runaway And we are stayd for at Bassanios feast JESSICA I will make fast the doors and gild myself With some moe ducats and be with you straight Exit above GRATIANO Now by my hood a gentle and no"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "3d035e09-42e7-4d5b-9919-0e1d0d96586b",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "ENRY Suffolk ariseWelcome Queen Margaret I can express no kinder sign of love Than this kind kissO Lord that lends me life Lend me a heart replete with thankfulness For Thou hast given me in this beauteous face A world of earthly blessings to my soul If sympathy of love unite our thoughts QUEEN MARGARET Great King of England and my gracious lord The mutual conference that my mind hath had By day by night waking and in my dreams In courtly company or at my beads With you mine alderliefest sovereign Makes me the bolder to salute my King With ruder terms such as my wit"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "4499aaa1-0268-4891-ada9-de0a8c4e6c23",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "oning none Come go with me Go sirrah trudge about Through fair Verona find those persons out Whose names are written there gives a paper and to them say My house and welcome on their pleasure stay Exeunt Capulet and Paris SERVANT Find them out whose names are written here It is written that the shoemaker should meddle with his yard and the tailor with his last the fisher with his pencil and the painter with his nets but I am sent to find those persons whose names are here writ and can never find what names the writing person hath here writ I must to the learned In good time Enter Benvolio and"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    }
+  ]
+}

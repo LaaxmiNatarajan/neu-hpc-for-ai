@@ -1,0 +1,9 @@
+# Add course-approved, CUDA-compatible versions before installing.
+# Core packages commonly used by this project:
+torch
+transformers
+fastapi
+uvicorn
+httpx
+modal
+pytest

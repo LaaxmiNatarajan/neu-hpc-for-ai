@@ -1,0 +1,194 @@
+{
+  "data": [
+    {
+      "session_id": "7d9f770d-9b66-416e-83b3-4cf665c36ecc",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " not worth a breakfast in the cheapest country under the cope shall undo a whole household let me be gelded like a spaniel Come your ways MARINA Whither would you have me BOULT I must have your maidenhead taken off or the common hangman shall execute it Come your ways Well have no more gentlemen driven away Come your ways I say Reenter Bawd BAWD How now whats the matter BOULT Worse and worse mistress she has here spoken holy words to the Lord Lysimachus BAWD O abominable BOULT She makes our profession as it were to stink afore the face of the gods B"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "1726cf2c-ab21-4abc-84b3-3169988bdf3d",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " and loathsome beggar And if the boy have not a womans gift To rain a shower of commanded tears An onion will do well for such a shift Which in a napkin being close conveyd Shall in despite enforce a watery eye See this dispatchd with all the haste thou canstAnon Ill give thee more instructions Exit Servant I know the boy will well usurp the grace Voice gait and action of a gentlewoman I long to hear him call the drunkard husband And how my men will stay themselves from laughter When they do homage to this simple peasant Ill in to counsel them haply my presence May well ab"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "53a656ef-0d68-48df-a93f-76378e935922",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " with old woes new wail my dear times waste Then can I drown an eye unused to flow For precious friends hid in deaths dateless night And weep afresh loves long since cancelled woe And moan th expense of many a vanished sight Then can I grieve at grievances foregone And heavily from woe to woe tell oer The sad account of forebemoaned moan Which I new pay as if not paid before But if the while I think on thee dear friend All losses are restored and sorrows end 31 Thy bosom is endeared with all hearts Which I by lacking have supposed dead And there reign"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "ec81eba5-df61-4f47-9cc8-80ffe1ee57b9",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "land as being forsaken or to bind him up a rod as being worthy to be whipped DON PEDRO To be whipped Whats his fault BENEDICK The flat transgression of a schoolboy who being overjoyd with finding a birds nest shows it his companion and he steals it DON PEDRO Wilt thou make a trust a transgression The transgression is in the stealer BENEDICK Yet it had not been amiss the rod had been made and the garland too for the garland he might have worn himself and the rod he might have bestowed on you who as I take it have stolen his birds nest DON PEDRO I"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "88cd5905-d9c5-492a-82d1-58ce01e6ac85",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " quarrel AJAX I bade the vile owl go learn me the tenour of the proclamation and he rails upon me THERSITES I serve thee not AJAX Well go to go to THERSITES I serve here voluntary ACHILLES Your last service was suffrance twas not voluntary No man is beaten voluntary Ajax was here the voluntary and you as under an impress THERSITES Een so a great deal of your wit too lies in your sinews or else there be liars Hector shall have a great catch and knock out either of your brains a were as good crack a fusty nut with no kernel ACHILLES"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "315ffc99-34db-428d-8232-50623aea3a2e",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "ORGE A little gale will soon disperse that cloud And blow it to the source from whence it came Thy very beams will dry those vapours up For every cloud engenders not a storm RICHARD The Queen is valued thirty thousand strong And Somerset with Oxford fled to her If she have time to breathe be well assured Her faction will be full as strong as ours KING EDWARD We are advertised by our loving friends That they do hold their course toward Tewkesbury We having now the best at Barnet field Will thither straight for willingness rids way And as we march our strength will be augmented In every county as we go"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "41034f24-d545-45fd-b11b-73965e93762c",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "same feather Post blowing a horn within KING LEWIS Warwick this is some post to us or thee Enter the Post POST My lord ambassador these letters are for you Sent from your brother Marquess Montague These from our king unto your Majesty And madam these for you from whom I know not They all read their letters OXFORD I like it well that our fair Queen and mistress Smiles at her news while Warwick frowns at his PRINCE EDWARD Nay mark how Lewis stamps as he were nettled I hope alls for the best KING LEWIS Warwick what are thy news And yours fair Queen QUEEN MARG"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "f7eb8f74-62be-424c-8aa4-2a4cab61d630",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " life I tell thee Ned thou hast lost much honour that thou wert not with me in this action but sweet Nedto sweeten which name of Ned I give thee this pennyworth of sugar clapped even now into my hand by an underskinker one that never spake other English in his life than Eight shillings and sixpence and You are welcome with this shrill addition Anon anon sir Score a pint of bastard in the Halfmoon or so But Ned to drive away the time till Falstaff come I prithee do thou stand in some byroom while I question my puny drawer to what end he gave me"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "20b2386b-ee24-4f63-9096-a64dd713290c",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": " I do wake some planet strike me down That I may slumber an eternal sleep Speak gentle niece what stern ungentle hands Hath lopped and hewed and made thy body bare Of her two branches those sweet ornaments Whose circling shadows kings have sought to sleep in And might not gain so great a happiness As half thy love Why dost not speak to me Alas a crimson river of warm blood Like to a bubbling fountain stirred with wind Doth rise and fall between thy rosed lips Coming and going with thy honey breath But sure some Tereus hath deflowered thee And lest thou shouldst detect him cut thy tongue Ah"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    },
+    {
+      "session_id": "c77c3d42-e9b0-49ac-b009-21f1696aa302",
+      "payloads": [
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "ed up and bred one that is a prisoner nine years old DUKE How came it that the absent Duke had not either delivered him to his liberty or executed him I have heard it was ever his manner to do so PROVOST His friends still wrought reprieves for him and indeed his fact till now in the government of Lord Angelo came not to an undoubtful proof DUKE It is now apparent PROVOST Most manifest and not denied by himself DUKE Hath he borne himself penitently in prison How seems he to be touched PROVOST A man that apprehends death no more dreadfully but as a drunken sleep careless"
+            }
+          ],
+          "model": "Qwen/Qwen3-0.6B",
+          "stream": true,
+          "max_completion_tokens": 32,
+          "stream_options": {
+            "include_usage": true
+          }
+        }
+      ]
+    }
+  ]
+}
