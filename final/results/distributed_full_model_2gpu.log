@@ -1,0 +1,194 @@
+✓ Initialized. View run at 
+https://modal.com/apps/neu-info5100-oak-spr-2025/main/ap-gB2TBEiRstXUompUf5f05g
+✓ Created objects.
+├── 🔨 Created mount /home/laaxmi/HPC/neu-hpc-for-ai/final/run_distributed_hf_ep_modal.py
+├── 🔨 Created mount final/distributed/distributed_hf_integration.py
+├── 🔨 Created mount final/moe/cutile_expert.py
+├── 🔨 Created mount final/moe/__init__.py
+├── 🔨 Created mount final/distributed/run_distributed_hf_worker.py
+└── 🔨 Created function run_distributed.
+========================================================================
+MODAL TWO-H200 DISTRIBUTED QWEN3 TEST
+========================================================================
+PyTorch: 2.10.0+cu128
+CUDA: 12.8
+Visible GPUs: 2
+
+Launching: /usr/local/bin/python -m torch.distributed.run --standalone --nnodes=1 --nproc_per_node=2 /root/final/distributed/run_distributed_hf_worker.py
+Rank 1: GPU 1: NVIDIA H200
+========================================================================
+QWEN3-30B-A3B FULL-MODEL DISTRIBUTED EXPERT PARALLELISM
+========================================================================
+Rank 0: GPU 0: NVIDIA H200
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Rank 1: loading full Hugging Face model...
+Rank 0: loading full Hugging Face model...
+
+[1AFetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]
+[1AFetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]
+[1AFetching 16 files:   6%|▋         | 1/16 [00:19<04:59, 20.00s/it]
+[1AFetching 16 files:   6%|▋         | 1/16 [00:19<04:59, 19.97s/it]
+[1AFetching 16 files:  12%|█▎        | 2/16 [00:26<02:46, 11.86s/it]
+[1AFetching 16 files:  12%|█▎        | 2/16 [00:26<02:45, 11.85s/it]
+[1AFetching 16 files:  19%|█▉        | 3/16 [00:27<01:28,  6.84s/it]
+[1AFetching 16 files:  19%|█▉        | 3/16 [00:26<01:28,  6.83s/it]
+[1AFetching 16 files:  25%|██▌       | 4/16 [00:30<01:05,  5.44s/it]
+[1AFetching 16 files:  25%|██▌       | 4/16 [00:30<01:05,  5.44s/it]
+[1AFetching 16 files:  31%|███▏      | 5/16 [00:35<00:57,  5.19s/it]
+[1AFetching 16 files:  31%|███▏      | 5/16 [00:35<00:57,  5.19s/it]
+[1AFetching 16 files:  38%|███▊      | 6/16 [00:40<00:52,  5.29s/it]
+[1AFetching 16 files:  38%|███▊      | 6/16 [00:40<00:52,  5.30s/it]
+[1AFetching 16 files:  44%|████▍     | 7/16 [00:43<00:39,  4.41s/it]
+[1AFetching 16 files:  44%|████▍     | 7/16 [00:43<00:39,  4.41s/it]
+[1AFetching 16 files:  50%|█████     | 8/16 [00:46<00:32,  4.01s/it]
+[1AFetching 16 files:  50%|█████     | 8/16 [00:46<00:32,  4.01s/it]
+[1AFetching 16 files:  56%|█████▋    | 9/16 [00:52<00:32,  4.58s/it]
+[1AFetching 16 files:  56%|█████▋    | 9/16 [00:52<00:32,  4.58s/it]
+[1AFetching 16 files:  62%|██████▎   | 10/16 [00:55<00:25,  4.27s/it]
+[1AFetching 16 files:  62%|██████▎   | 10/16 [00:55<00:25,  4.27s/it]
+[1AFetching 16 files:  69%|██████▉   | 11/16 [01:01<00:24,  4.85s/it]
+[1AFetching 16 files:  69%|██████▉   | 11/16 [01:01<00:24,  4.85s/it]
+[1AFetching 16 files:  75%|███████▌  | 12/16 [01:06<00:19,  4.80s/it]
+[1AFetching 16 files:  75%|███████▌  | 12/16 [01:06<00:19,  4.80s/it]
+[1AFetching 16 files:  81%|████████▏ | 13/16 [01:12<00:15,  5.14s/it]
+[1AFetching 16 files:  81%|████████▏ | 13/16 [01:12<00:15,  5.14s/it]
+[1AFetching 16 files:  88%|████████▊ | 14/16 [01:16<00:09,  4.83s/it]
+[1AFetching 16 files:  88%|████████▊ | 14/16 [01:16<00:09,  4.83s/it]
+[1AFetching 16 files:  94%|█████████▍| 15/16 [01:20<00:04,  4.62s/it]
+[1AFetching 16 files:  94%|█████████▍| 15/16 [01:20<00:04,  4.63s/it]
+[1AFetching 16 files: 100%|██████████| 16/16 [01:21<00:00,  3.35s/it]Fetching 16 files: 100%|██████████| 16/16 [01:21<00:00,  5.07s/it]
+
+[1AFetching 16 files: 100%|██████████| 16/16 [01:21<00:00,  3.34s/it]Fetching 16 files: 100%|██████████| 16/16 [01:21<00:00,  5.07s/it]
+
+[1ALoading weights:   0%|          | 0/531 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 0/531 [00:00<?, ?it/s]
+[1ALoading weights:   1%|          | 4/531 [00:00<00:24, 21.48it/s]
+[1ALoading weights:   1%|          | 4/531 [00:00<00:26, 20.11it/s]
+[1ALoading weights:   3%|▎         | 15/531 [00:00<00:11, 44.50it/s]
+[1ALoading weights:   3%|▎         | 15/531 [00:00<00:12, 41.47it/s]
+[1ALoading weights:   5%|▍         | 26/531 [00:00<00:09, 52.79it/s]
+[1ALoading weights:   5%|▍         | 26/531 [00:00<00:10, 50.26it/s]
+[1ALoading weights:   7%|▋         | 37/531 [00:00<00:09, 53.46it/s]
+[1ALoading weights:   7%|▋         | 37/531 [00:00<00:09, 53.79it/s]
+[1ALoading weights:   9%|▉         | 48/531 [00:00<00:08, 58.01it/s]
+[1ALoading weights:   9%|▉         | 48/531 [00:00<00:08, 57.40it/s]
+[1ALoading weights:  11%|█         | 59/531 [00:01<00:07, 59.56it/s]
+[1ALoading weights:  11%|█         | 59/531 [00:01<00:07, 59.72it/s]
+[1ALoading weights:  13%|█▎        | 70/531 [00:01<00:07, 61.23it/s]
+[1ALoading weights:  13%|█▎        | 70/531 [00:01<00:07, 61.07it/s]
+[1ALoading weights:  15%|█▌        | 81/531 [00:01<00:07, 62.38it/s]
+[1ALoading weights:  15%|█▌        | 81/531 [00:01<00:07, 62.06it/s]
+[1ALoading weights:  17%|█▋        | 92/531 [00:01<00:07, 62.69it/s]
+[1ALoading weights:  17%|█▋        | 92/531 [00:01<00:06, 63.09it/s]
+[1ALoading weights:  19%|█▉        | 103/531 [00:01<00:06, 63.43it/s]
+[1ALoading weights:  19%|█▉        | 103/531 [00:01<00:06, 63.06it/s]
+[1ALoading weights:  21%|██▏       | 114/531 [00:01<00:06, 63.94it/s]
+[1ALoading weights:  21%|██▏       | 114/531 [00:01<00:06, 63.56it/s]
+[1ALoading weights:  24%|██▎       | 125/531 [00:02<00:06, 63.45it/s]
+[1ALoading weights:  24%|██▎       | 125/531 [00:02<00:06, 64.21it/s]
+[1ALoading weights:  26%|██▌       | 136/531 [00:02<00:06, 63.23it/s]
+[1ALoading weights:  26%|██▌       | 136/531 [00:02<00:06, 63.85it/s]
+[1ALoading weights:  28%|██▊       | 147/531 [00:02<00:06, 63.42it/s]
+[1ALoading weights:  28%|██▊       | 147/531 [00:02<00:06, 63.76it/s]
+[1ALoading weights:  30%|██▉       | 158/531 [00:02<00:05, 63.06it/s]
+[1ALoading weights:  30%|██▉       | 158/531 [00:02<00:05, 63.80it/s]
+[1ALoading weights:  32%|███▏      | 169/531 [00:02<00:05, 63.50it/s]
+[1ALoading weights:  32%|███▏      | 169/531 [00:02<00:05, 63.76it/s]
+[1ALoading weights:  34%|███▍      | 180/531 [00:02<00:05, 63.28it/s]
+[1ALoading weights:  34%|███▍      | 180/531 [00:02<00:05, 63.56it/s]
+[1ALoading weights:  36%|███▌      | 191/531 [00:03<00:05, 63.69it/s]
+[1ALoading weights:  36%|███▌      | 191/531 [00:03<00:05, 63.39it/s]
+[1ALoading weights:  38%|███▊      | 202/531 [00:03<00:05, 63.08it/s]
+[1ALoading weights:  38%|███▊      | 202/531 [00:03<00:05, 63.38it/s]
+[1ALoading weights:  40%|████      | 213/531 [00:03<00:05, 63.57it/s]
+[1ALoading weights:  40%|████      | 213/531 [00:03<00:04, 63.80it/s]
+[1ALoading weights:  42%|████▏     | 224/531 [00:03<00:04, 63.26it/s]
+[1ALoading weights:  42%|████▏     | 224/531 [00:03<00:04, 64.32it/s]
+[1ALoading weights:  44%|████▍     | 235/531 [00:03<00:04, 63.67it/s]
+[1ALoading weights:  44%|████▍     | 235/531 [00:03<00:04, 63.48it/s]
+[1ALoading weights:  46%|████▋     | 246/531 [00:04<00:04, 63.86it/s]
+[1ALoading weights:  46%|████▋     | 246/531 [00:04<00:04, 62.90it/s]
+[1ALoading weights:  48%|████▊     | 257/531 [00:04<00:04, 64.36it/s]
+[1ALoading weights:  48%|████▊     | 257/531 [00:04<00:04, 62.20it/s]
+[1ALoading weights:  50%|█████     | 268/531 [00:04<00:04, 65.03it/s]
+[1ALoading weights:  50%|█████     | 268/531 [00:04<00:04, 63.40it/s]
+[1ALoading weights:  53%|█████▎    | 279/531 [00:04<00:03, 65.40it/s]
+[1ALoading weights:  53%|█████▎    | 279/531 [00:04<00:03, 63.26it/s]
+[1ALoading weights:  55%|█████▍    | 290/531 [00:04<00:03, 64.85it/s]
+[1ALoading weights:  55%|█████▍    | 290/531 [00:04<00:03, 63.32it/s]
+[1ALoading weights:  57%|█████▋    | 301/531 [00:04<00:03, 64.13it/s]
+[1ALoading weights:  57%|█████▋    | 301/531 [00:04<00:03, 63.23it/s]
+[1ALoading weights:  59%|█████▉    | 312/531 [00:05<00:03, 64.27it/s]
+[1ALoading weights:  59%|█████▉    | 312/531 [00:05<00:03, 63.93it/s]
+[1ALoading weights:  61%|██████    | 323/531 [00:05<00:03, 64.80it/s]
+[1ALoading weights:  61%|██████    | 323/531 [00:05<00:03, 63.71it/s]
+[1ALoading weights:  63%|██████▎   | 334/531 [00:05<00:03, 64.26it/s]
+[1ALoading weights:  63%|██████▎   | 334/531 [00:05<00:03, 64.02it/s]
+[1ALoading weights:  65%|██████▍   | 345/531 [00:05<00:02, 63.99it/s]
+[1ALoading weights:  65%|██████▍   | 345/531 [00:05<00:02, 63.12it/s]
+[1ALoading weights:  67%|██████▋   | 356/531 [00:05<00:02, 63.20it/s]
+[1ALoading weights:  67%|██████▋   | 356/531 [00:05<00:02, 62.77it/s]
+[1ALoading weights:  69%|██████▉   | 367/531 [00:05<00:02, 63.00it/s]
+[1ALoading weights:  69%|██████▉   | 367/531 [00:05<00:02, 62.78it/s]
+[1ALoading weights:  71%|███████   | 378/531 [00:06<00:02, 63.35it/s]
+[1ALoading weights:  71%|███████   | 378/531 [00:06<00:02, 62.71it/s]
+[1ALoading weights:  73%|███████▎  | 389/531 [00:06<00:02, 63.05it/s]
+[1ALoading weights:  73%|███████▎  | 389/531 [00:06<00:02, 63.51it/s]
+[1ALoading weights:  75%|███████▌  | 400/531 [00:06<00:02, 63.01it/s]
+[1ALoading weights:  75%|███████▌  | 400/531 [00:06<00:02, 63.21it/s]
+[1ALoading weights:  77%|███████▋  | 411/531 [00:06<00:01, 62.41it/s]
+[1ALoading weights:  77%|███████▋  | 411/531 [00:06<00:01, 63.51it/s]
+[1ALoading weights:  79%|███████▉  | 422/531 [00:06<00:01, 62.65it/s]
+[1ALoading weights:  79%|███████▉  | 422/531 [00:06<00:01, 63.90it/s]
+[1ALoading weights:  82%|████████▏ | 433/531 [00:06<00:01, 62.94it/s]
+[1ALoading weights:  82%|████████▏ | 433/531 [00:06<00:01, 63.38it/s]
+[1ALoading weights:  84%|████████▎ | 444/531 [00:07<00:01, 61.89it/s]
+[1ALoading weights:  84%|████████▎ | 444/531 [00:07<00:01, 63.55it/s]
+[1ALoading weights:  86%|████████▌ | 455/531 [00:07<00:01, 61.86it/s]
+[1ALoading weights:  86%|████████▌ | 455/531 [00:07<00:01, 63.44it/s]
+[1ALoading weights:  88%|████████▊ | 466/531 [00:07<00:01, 62.02it/s]
+[1ALoading weights:  88%|████████▊ | 466/531 [00:07<00:01, 63.51it/s]
+[1ALoading weights:  90%|████████▉ | 477/531 [00:07<00:00, 61.48it/s]
+[1ALoading weights:  90%|████████▉ | 477/531 [00:07<00:00, 63.61it/s]
+[1ALoading weights:  92%|█████████▏| 488/531 [00:07<00:00, 61.50it/s]
+[1ALoading weights:  92%|█████████▏| 488/531 [00:07<00:00, 63.48it/s]
+[1ALoading weights:  94%|█████████▍| 499/531 [00:08<00:00, 61.13it/s]
+[1ALoading weights:  94%|█████████▍| 499/531 [00:08<00:00, 62.49it/s]
+[1ALoading weights:  96%|█████████▌| 510/531 [00:08<00:00, 61.55it/s]
+[1ALoading weights:  96%|█████████▌| 510/531 [00:08<00:00, 62.82it/s]
+[1ALoading weights:  98%|█████████▊| 521/531 [00:08<00:00, 58.75it/s]
+[1ALoading weights:  98%|█████████▊| 521/531 [00:08<00:00, 60.88it/s]Loading weights: 100%|██████████| 531/531 [00:08<00:00, 62.80it/s]
+Loading weights: 100%|██████████| 531/531 [00:08<00:00, 63.02it/s]
+Rank 1: model load seconds 92.85
+Rank 1: running original HF reference...
+Rank 0: model load seconds 92.81
+Rank 0: running original HF reference...
+Rank 1: installing distributed expert parallelism...
+Rank 0: installing distributed expert parallelism...
+Rank 0: sharded experts [0, 63] across 48 MoE layers
+/usr/local/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1201 22:35:46.693351889 ProcessGroupNCCL.cpp:5138] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+Rank 1: sharded experts [64, 127] across 48 MoE layers
+Rank 1: running distributed CUDA Tile forward...Rank 0: running distributed CUDA Tile forward...
+
+
+========================================================================
+DISTRIBUTED FULL-MODEL CORRECTNESS RESULTS
+========================================================================
+World size: 2
+MoE layers replaced: 48
+Experts per GPU: 64
+Reference logits shape: (1, 1, 151936)
+Distributed logits shape: (1, 1, 151936)
+Maximum absolute error: 0.01171875
+Mean absolute error: 0.0017684531630948186
+Distributed forward seconds: 2.491
+GPU allocated memory GiB: 29.97
+
+[PASS] Two-GPU full-model distributed expert-parallel forward matches Hugging Face.
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/neu-info5100-oak-spr-2025/main/ap-gB2TBEiRstXUompUf5f05g
